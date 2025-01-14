@@ -1,4 +1,5 @@
-Die klassische Lotto (Lotto steht hier als Synonym für die deutsche Lotterie) bestehlt aus Anzahl x an Zahlen welche aus einem y Anzahl an Zahlen gewählt werden. Beispiel das deutsche Lotto sind 6 aus 49. Bedeutet der Spieler wählt 6 Zahlen aus 1 bis 49. Es werden bei der Ziehung dann 6 Zahlen ebenso gezogen.<br>
+Die klassische Lotto (Lotto steht hier als Synonym für die deutsche Lotterie) bestehlt aus Anzahl x an Zahlen welche aus einem y Anzahl an Zahlen gewählt werden.<br>
+Beispiel das deutsche Lotto sind 6 aus 49. Bedeutet der Spieler wählt 6 Zahlen aus 1 bis 49. Es werden bei der Ziehung dann 6 Zahlen ebenso gezogen.<br>
 Umso mehr gezogene Zahlen mit den gewählten Zahlen des Spielers übereinstimmen, umso höher ist der gewonnene Preis.
 
 Alle klassischen Lottos werden im Ordner LuckLottery > Lottery > ClassicLotto abgelegt. Standart mäßig gibt es ein vordefiniertes klassischen Lotto, dass "Lotto.yml".<br>
