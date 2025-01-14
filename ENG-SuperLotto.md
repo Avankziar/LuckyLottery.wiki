@@ -3,7 +3,7 @@ For example, in the PowerBall from the USA, the player can choose from 5 out of 
 
 All super lotteries are stored in the LuckLottery > Lottery > SuperLotto folder. By default, there is a predefined super lotteries called "PowerBall.yml".
 
-An unlimited number of new super lotteries can be added. The only limitation is that they must be stored in this folder. It will not work if it is stored in a subfolder of ClassicLotto. Tip: Lotteries you don't want can be put in a subfolder if you want them to be deactivated.
+An unlimited number of new super lotteries can be added. The only limitation is that they must be stored in this folder. It will not work if it is stored in a subfolder of SuperLotto. Tip: Lotteries you don't want can be put in a subfolder if you want them to be deactivated.
 
 Participating in a super lottery is easy. The standard command is /superlotto play PowerBall.<br>
 The rest is now explained in the chat, where you can click on the numbers you want to select them.
