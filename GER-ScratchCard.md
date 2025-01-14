@@ -1,7 +1,7 @@
 ScratchCard, Englisch für Rubbellos, sind Lotterien wo der Spieler x Anzahl an Felder zum freirubbel(klicken) bekommt. Sobald alle Gewinne der Felder frei erkennbar sind, wird der Gewinn oder die Gewinne ausgewertet.<br>
 Dabei spielt es eine Rolle, wie viele Felder den gleichen Gewinn aufzeigen müssen um gewonnen zu werden.
 Beispiel mit schon frei gerubbelten Felder:
-![lly scratchcard win](https://github.com/user-attachments/assets/d5cecaf4-2bcd-43f7-b817-5fbe8635d916)
+![lly scratchcard win](https://github.com/user-attachments/assets/d5cecaf4-2bcd-43f7-b817-5fbe8635d916)<br>
 Hier sieht man, dass es 8 Felder gibt. In diesen 8 Feldern kam die 22$ und die 88$ jeweils zwei mal vor.<br>
 And der darunter liegenden Rechnung erkennt man, dass man (2-2+1) 2 mal gezogen hat, minimum 2 mal ziehen muss plus 1 und den Preis zu erhalten, was einen gesamt Gewinn von 110$ ergibt.
 
