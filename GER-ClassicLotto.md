@@ -5,6 +5,9 @@ Umso mehr gezogene Zahlen mit den gewählten Zahlen des Spielers übereinstimmen
 Alle klassischen Lottos werden im Ordner LuckLottery > Lottery > ClassicLotto abgelegt. Standart mäßig gibt es ein vordefiniertes klassischen Lotto, dass "Lotto.yml".<br>
 Es können unbegrenzt neue klassische Lotterien hinzugefügt werden. Die einzige Begrenzung ist, diese müssen in diesem Ordner abgelegt werden. Es funktioniert nicht, wenn es in einem Unterordner von ClassicLotto abgelegt wurde. Tipp: Nicht gewünschte Lotterien können somit in einen Unterordner gelegt werden, wenn sie deaktiviert sein sollen.
 
+Das Teilnehmen an einer klassischen Lotterie ist einfach. Standartgemäß nutzt man den Befehl /classiclotto play Lotto.<br>
+Der Rest wird nun im Chat erklärt, wobei man dort die gewünschten Zahlen anklicken kann um sie auszuwählen.
+
 Die Standart Datei sieht so aus:
 ```
 file-version: 1
