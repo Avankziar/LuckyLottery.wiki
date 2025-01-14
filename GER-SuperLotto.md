@@ -2,7 +2,7 @@ SuperLotto, ein Synonym für eine Gruppe von Lotterien (Bspw. EuroJackpot, Power
 Beispielsweise im PowerBall aus USA kann der Spieler aus 5 aus 69 sowie 1 aus 26 gewählt werden. In Deutschland wwürde man im EuroJackpot die 1 aus 26 SuperZahlen nennen, daher der Name "SuperLotto" (Lotto ist die Standartlotterie in Deutschland).
 
 Alle super Lottos werden im Ordner LuckLottery > Lottery > SuperLotto abgelegt. Standartmäßig gibt es ein vordefiniertes super Lotto, dass "PowerBall.yml".
-Es können unbegrenzt neue super Lotterien hinzugefügt werden. Die einzige Begrenzung ist, diese müssen in diesem Ordner abgelegt werden. Es funktioniert nicht, wenn es in einem Unterordner von ClassicLotto abgelegt wurde. Tipp: Nicht gewünschte Lotterien können somit in einen Unterordner gelegt werden, wenn sie deaktiviert sein sollen.
+Es können unbegrenzt neue super Lotterien hinzugefügt werden. Die einzige Begrenzung ist, diese müssen in diesem Ordner abgelegt werden. Es funktioniert nicht, wenn es in einem Unterordner von SuperLotto abgelegt wurde. Tipp: Nicht gewünschte Lotterien können somit in einen Unterordner gelegt werden, wenn sie deaktiviert sein sollen.
 
 Das Teilnehmen an einer super Lotterie ist einfach. Standartgemäß nutzt man den Befehl /superlotto play PowerBall.<br>
 Der Rest wird nun im Chat erklärt, wobei man dort die gewünschten Zahlen anklicken kann um sie auszuwählen.
