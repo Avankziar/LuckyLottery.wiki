@@ -105,7 +105,7 @@ WinningClass:
     #
     #ExecutableCommand ist eine Liste aus Befehlen, welche beim gewinnen der Gewinnklasse per Konsole ausgelöst werden. Diese Liste muss nicht bei allen Gewinnklassen dabei stehen.
     #Dabei ist diese Liste wie folgt aufgebaut:
-    #Der erste Parameter ist entweder SPIGOT oder PROXY. Es deklariert wo der Befehl von der Konsole ausgelöst werden soll. Achtung! VELOCITY ist nur möglich wenn ein Drittplugin das Interface CommandToVelocity über IFH bereitstellt.
+    #Der erste Parameter ist entweder SPIGOT oder PROXY. Es deklariert wo der Befehl von der Konsole ausgelöst werden soll. Achtung! PROXY ist nur möglich wenn ein Drittplugin das Interface CommandToVelocity über IFH bereitstellt.
     #Der zweite Parameter determiniert eine Wahrscheinlichkeit von 0 bis 100%. D.h. dass wenn man die Gewinnklasse schon gewonnen hat, könnte man damit nochmal eine Ausführungswahrscheinlichkeit determinieren.
     #Der dritte und vierte Parameter ist ein Randomgenerator. Sollte man im Befehl eine Zahl benötigen, kann man diese vom Randomgenerator auswürfeln lassen. Der Dritte ist dabei der Start und der vierte das Ende des Bereichs der random generierten Zahlen.
     #Parameter Fünf ist ein boolean, der bestimmt dass wenn 'true' der RandomWert von 3. & 4. als Double dargestellt werden soll. Aka aus der random Zahl 12 wird dann 12.0. Wenn es eine Ganzzahl sein soll, bleibt der Wert auf false.
